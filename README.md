@@ -8,7 +8,7 @@ Run `python3 -m http.server 8000` and open http://localhost:8000. Serve over HTT
 
 ## Data
 
-`assets/flights.json` holds the 71 completed flights. Statistics update with both year and search filters. Airline names are normalized, distances come from the source log, and durations count only recorded minutes (two are missing). Upcoming and cancelled flights are excluded. The site does not expose booking references or passenger details.
+`assets/flights.json` holds the 75 completed flights. Statistics update with both year and search filters. Airline names are normalized, distances come from the source log, and durations count only recorded minutes (six are missing). Upcoming and cancelled flights are excluded. The site does not expose booking references or passenger details.
 
 Public data excludes ticket prices and financial details. Hawaii return details remain placeholders.
 

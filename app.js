@@ -132,7 +132,7 @@ function renderMap(data,codes){
 }
 async function init(){
  try {
- [flights,world]=await Promise.all([fetch('assets/flights.json?v=showcase-1').then(r=>{if(!r.ok)throw Error('Flight data unavailable');return r.json();}),fetch('assets/world.json').then(r=>{if(!r.ok)throw Error('Map data unavailable');return r.json();})]);
+ [flights,world]=await Promise.all([fetch('assets/flights.json?v=new-orleans-2026').then(r=>{if(!r.ok)throw Error('Flight data unavailable');return r.json();}),fetch('assets/world.json').then(r=>{if(!r.ok)throw Error('Map data unavailable');return r.json();})]);
  const years=[...new Set(flights.map(f=>f.date.slice(0,4)))].sort();
  for(const y of ['all',...years]){const b=document.createElement('button');b.textContent=y==='all'?'All time':y;b.dataset.year=y;b.onclick=()=>{year=y;render();};$('years').append(b);}
  const svg=d3.select('#map');
