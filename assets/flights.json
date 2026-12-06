@@ -8,15 +8,6 @@
     "destination": "STV",
     "miles": 582,
     "minutes": 90,
-    "price": {
-      "firstFlightId": 1,
-      "amountCents": 250000,
-      "currency": "INR",
-      "type": "Confirmed (user-provided, approx)",
-      "legAmountCents": 250000,
-      "legsInBooking": 1,
-      "approximate": true
-    },
     "durationApproximate": true
   },
   {
@@ -27,16 +18,7 @@
     "origin": "BOM",
     "destination": "SIN",
     "miles": 2437,
-    "minutes": 330,
-    "price": {
-      "firstFlightId": 2,
-      "amountCents": 4121600,
-      "currency": "INR",
-      "type": "Confirmed",
-      "legAmountCents": 2060800,
-      "legsInBooking": 2,
-      "approximate": false
-    }
+    "minutes": 330
   },
   {
     "id": 3,
@@ -46,16 +28,7 @@
     "origin": "SIN",
     "destination": "SEA",
     "miles": 8065,
-    "minutes": 880,
-    "price": {
-      "firstFlightId": 2,
-      "amountCents": 4121600,
-      "currency": "INR",
-      "type": "Confirmed",
-      "legAmountCents": 2060800,
-      "legsInBooking": 2,
-      "approximate": false
-    }
+    "minutes": 880
   },
   {
     "id": 4,
@@ -65,16 +38,7 @@
     "origin": "SEA",
     "destination": "SFO",
     "miles": 679,
-    "minutes": 136,
-    "price": {
-      "firstFlightId": 4,
-      "amountCents": 0,
-      "currency": "USD",
-      "type": "Sponsored \u2014 $0",
-      "legAmountCents": 0,
-      "legsInBooking": 1,
-      "approximate": false
-    }
+    "minutes": 136
   },
   {
     "id": 5,
@@ -84,16 +48,7 @@
     "origin": "SEA",
     "destination": "FRA",
     "miles": 5093,
-    "minutes": 615,
-    "price": {
-      "firstFlightId": 5,
-      "amountCents": 80697,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 20175,
-      "legsInBooking": 4,
-      "approximate": false
-    }
+    "minutes": 615
   },
   {
     "id": 6,
@@ -103,16 +58,7 @@
     "origin": "FRA",
     "destination": "BOM",
     "miles": 4082,
-    "minutes": 500,
-    "price": {
-      "firstFlightId": 5,
-      "amountCents": 80697,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 20174,
-      "legsInBooking": 4,
-      "approximate": false
-    }
+    "minutes": 500
   },
   {
     "id": 7,
@@ -122,16 +68,7 @@
     "origin": "BOM",
     "destination": "FRA",
     "miles": 4082,
-    "minutes": 565,
-    "price": {
-      "firstFlightId": 5,
-      "amountCents": 80697,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 20174,
-      "legsInBooking": 4,
-      "approximate": false
-    }
+    "minutes": 565
   },
   {
     "id": 8,
@@ -141,16 +78,7 @@
     "origin": "FRA",
     "destination": "SEA",
     "miles": 5093,
-    "minutes": 645,
-    "price": {
-      "firstFlightId": 5,
-      "amountCents": 80697,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 20174,
-      "legsInBooking": 4,
-      "approximate": false
-    }
+    "minutes": 645
   },
   {
     "id": 9,
@@ -160,16 +88,7 @@
     "origin": "SEA",
     "destination": "BOS",
     "miles": 2489,
-    "minutes": 326,
-    "price": {
-      "firstFlightId": 9,
-      "amountCents": 13840,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 13840,
-      "legsInBooking": 1,
-      "approximate": false
-    }
+    "minutes": 326
   },
   {
     "id": 10,
@@ -179,16 +98,7 @@
     "origin": "PHL",
     "destination": "SEA",
     "miles": 2372,
-    "minutes": 374,
-    "price": {
-      "firstFlightId": 10,
-      "amountCents": 19740,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 19740,
-      "legsInBooking": 1,
-      "approximate": false
-    }
+    "minutes": 374
   },
   {
     "id": 11,
@@ -198,16 +108,7 @@
     "origin": "SEA",
     "destination": "DXB",
     "miles": 7412,
-    "minutes": 875,
-    "price": {
-      "firstFlightId": 11,
-      "amountCents": 109364,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 27341,
-      "legsInBooking": 4,
-      "approximate": false
-    }
+    "minutes": 875
   },
   {
     "id": 12,
@@ -217,16 +118,7 @@
     "origin": "DXB",
     "destination": "BOM",
     "miles": 1197,
-    "minutes": 180,
-    "price": {
-      "firstFlightId": 11,
-      "amountCents": 109364,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 27341,
-      "legsInBooking": 4,
-      "approximate": false
-    }
+    "minutes": 180
   },
   {
     "id": 13,
@@ -236,16 +128,7 @@
     "origin": "BOM",
     "destination": "DXB",
     "miles": 1197,
-    "minutes": 200,
-    "price": {
-      "firstFlightId": 11,
-      "amountCents": 109364,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 27341,
-      "legsInBooking": 4,
-      "approximate": false
-    }
+    "minutes": 200
   },
   {
     "id": 14,
@@ -255,16 +138,7 @@
     "origin": "DXB",
     "destination": "SEA",
     "miles": 7412,
-    "minutes": 880,
-    "price": {
-      "firstFlightId": 11,
-      "amountCents": 109364,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 27341,
-      "legsInBooking": 4,
-      "approximate": false
-    }
+    "minutes": 880
   },
   {
     "id": 15,
@@ -274,16 +148,7 @@
     "origin": "SEA",
     "destination": "LAS",
     "miles": 867,
-    "minutes": 140,
-    "price": {
-      "firstFlightId": 15,
-      "amountCents": 26940,
-      "currency": "USD",
-      "type": "Allocated",
-      "legAmountCents": 13470,
-      "legsInBooking": 2,
-      "approximate": false
-    }
+    "minutes": 140
   },
   {
     "id": 16,
@@ -293,16 +158,7 @@
     "origin": "LAS",
     "destination": "SEA",
     "miles": 867,
-    "minutes": 170,
-    "price": {
-      "firstFlightId": 15,
-      "amountCents": 26940,
-      "currency": "USD",
-      "type": "Allocated",
-      "legAmountCents": 13470,
-      "legsInBooking": 2,
-      "approximate": false
-    }
+    "minutes": 170
   },
   {
     "id": 17,
@@ -312,16 +168,7 @@
     "origin": "SEA",
     "destination": "SFO",
     "miles": 679,
-    "minutes": 131,
-    "price": {
-      "firstFlightId": 17,
-      "amountCents": 77220,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 19305,
-      "legsInBooking": 4,
-      "approximate": false
-    }
+    "minutes": 131
   },
   {
     "id": 18,
@@ -331,16 +178,7 @@
     "origin": "SFO",
     "destination": "SAT",
     "miles": 1480,
-    "minutes": 211,
-    "price": {
-      "firstFlightId": 17,
-      "amountCents": 77220,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 19305,
-      "legsInBooking": 4,
-      "approximate": false
-    }
+    "minutes": 211
   },
   {
     "id": 19,
@@ -350,16 +188,7 @@
     "origin": "SAT",
     "destination": "SFO",
     "miles": 1480,
-    "minutes": 228,
-    "price": {
-      "firstFlightId": 17,
-      "amountCents": 77220,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 19305,
-      "legsInBooking": 4,
-      "approximate": false
-    }
+    "minutes": 228
   },
   {
     "id": 20,
@@ -369,16 +198,7 @@
     "origin": "SFO",
     "destination": "SEA",
     "miles": 679,
-    "minutes": 140,
-    "price": {
-      "firstFlightId": 17,
-      "amountCents": 77220,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 19305,
-      "legsInBooking": 4,
-      "approximate": false
-    }
+    "minutes": 140
   },
   {
     "id": 21,
@@ -388,16 +208,7 @@
     "origin": "SEA",
     "destination": "IAH",
     "miles": 1872,
-    "minutes": 248,
-    "price": {
-      "firstFlightId": 21,
-      "amountCents": 43020,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 10755,
-      "legsInBooking": 4,
-      "approximate": false
-    }
+    "minutes": 248
   },
   {
     "id": 22,
@@ -407,16 +218,7 @@
     "origin": "IAH",
     "destination": "MSY",
     "miles": 304,
-    "minutes": 70,
-    "price": {
-      "firstFlightId": 21,
-      "amountCents": 43020,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 10755,
-      "legsInBooking": 4,
-      "approximate": false
-    }
+    "minutes": 70
   },
   {
     "id": 23,
@@ -426,16 +228,7 @@
     "origin": "MSY",
     "destination": "SFO",
     "miles": 1908,
-    "minutes": 295,
-    "price": {
-      "firstFlightId": 21,
-      "amountCents": 43020,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 10755,
-      "legsInBooking": 4,
-      "approximate": false
-    }
+    "minutes": 295
   },
   {
     "id": 24,
@@ -445,16 +238,7 @@
     "origin": "SFO",
     "destination": "SEA",
     "miles": 679,
-    "minutes": 140,
-    "price": {
-      "firstFlightId": 21,
-      "amountCents": 43020,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 10755,
-      "legsInBooking": 4,
-      "approximate": false
-    }
+    "minutes": 140
   },
   {
     "id": 25,
@@ -464,16 +248,7 @@
     "origin": "SEA",
     "destination": "AUS",
     "miles": 1769,
-    "minutes": 245,
-    "price": {
-      "firstFlightId": 25,
-      "amountCents": 16890,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 16890,
-      "legsInBooking": 1,
-      "approximate": false
-    }
+    "minutes": 245
   },
   {
     "id": 26,
@@ -483,16 +258,7 @@
     "origin": "AUS",
     "destination": "MSY",
     "miles": 443,
-    "minutes": 83,
-    "price": {
-      "firstFlightId": 26,
-      "amountCents": 8390,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 8390,
-      "legsInBooking": 1,
-      "approximate": false
-    }
+    "minutes": 83
   },
   {
     "id": 27,
@@ -502,16 +268,7 @@
     "origin": "MSY",
     "destination": "SEA",
     "miles": 2084,
-    "minutes": 302,
-    "price": {
-      "firstFlightId": 27,
-      "amountCents": 12590,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 12590,
-      "legsInBooking": 1,
-      "approximate": false
-    }
+    "minutes": 302
   },
   {
     "id": 28,
@@ -521,16 +278,7 @@
     "origin": "SEA",
     "destination": "SFO",
     "miles": 679,
-    "minutes": 130,
-    "price": {
-      "firstFlightId": 28,
-      "amountCents": 27480,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 13740,
-      "legsInBooking": 2,
-      "approximate": false
-    }
+    "minutes": 130
   },
   {
     "id": 29,
@@ -540,16 +288,7 @@
     "origin": "SFO",
     "destination": "SEA",
     "miles": 679,
-    "minutes": 133,
-    "price": {
-      "firstFlightId": 28,
-      "amountCents": 27480,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 13740,
-      "legsInBooking": 2,
-      "approximate": false
-    }
+    "minutes": 133
   },
   {
     "id": 30,
@@ -559,16 +298,7 @@
     "origin": "SEA",
     "destination": "CUN",
     "miles": 2685,
-    "minutes": 356,
-    "price": {
-      "firstFlightId": 30,
-      "amountCents": 41932,
-      "currency": "USD",
-      "type": "Allocated",
-      "legAmountCents": 20966,
-      "legsInBooking": 2,
-      "approximate": false
-    }
+    "minutes": 356
   },
   {
     "id": 31,
@@ -578,16 +308,7 @@
     "origin": "CUN",
     "destination": "SEA",
     "miles": 2685,
-    "minutes": 409,
-    "price": {
-      "firstFlightId": 30,
-      "amountCents": 41932,
-      "currency": "USD",
-      "type": "Allocated",
-      "legAmountCents": 20966,
-      "legsInBooking": 2,
-      "approximate": false
-    }
+    "minutes": 409
   },
   {
     "id": 32,
@@ -598,16 +319,7 @@
     "destination": "DEN",
     "miles": 1022,
     "minutes": 159,
-    "price": {
-      "firstFlightId": 32,
-      "amountCents": 16720,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 8360,
-      "legsInBooking": 2,
-      "approximate": false
-    },
-    "note": "Itinerary assumed from a fellow traveler; ticket price confirmed by Samarth"
+    "note": "Itinerary assumed from a fellow traveler"
   },
   {
     "id": 33,
@@ -618,16 +330,7 @@
     "destination": "SEA",
     "miles": 1022,
     "minutes": 174,
-    "price": {
-      "firstFlightId": 32,
-      "amountCents": 16720,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 8360,
-      "legsInBooking": 2,
-      "approximate": false
-    },
-    "note": "Itinerary assumed from a fellow traveler; ticket price confirmed by Samarth"
+    "note": "Itinerary assumed from a fellow traveler"
   },
   {
     "id": 34,
@@ -637,16 +340,7 @@
     "origin": "SEA",
     "destination": "LAS",
     "miles": 867,
-    "minutes": 156,
-    "price": {
-      "firstFlightId": 34,
-      "amountCents": 15620,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 7810,
-      "legsInBooking": 2,
-      "approximate": false
-    }
+    "minutes": 156
   },
   {
     "id": 35,
@@ -656,16 +350,7 @@
     "origin": "LAS",
     "destination": "SEA",
     "miles": 867,
-    "minutes": 157,
-    "price": {
-      "firstFlightId": 34,
-      "amountCents": 15620,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 7810,
-      "legsInBooking": 2,
-      "approximate": false
-    }
+    "minutes": 157
   },
   {
     "id": 36,
@@ -675,16 +360,7 @@
     "origin": "SEA",
     "destination": "SIN",
     "miles": 8065,
-    "minutes": 1020,
-    "price": {
-      "firstFlightId": 36,
-      "amountCents": 159145,
-      "currency": "USD",
-      "type": "Allocated",
-      "legAmountCents": 39787,
-      "legsInBooking": 4,
-      "approximate": false
-    }
+    "minutes": 1020
   },
   {
     "id": 37,
@@ -694,16 +370,7 @@
     "origin": "SIN",
     "destination": "AMD",
     "miles": 2582,
-    "minutes": 340,
-    "price": {
-      "firstFlightId": 36,
-      "amountCents": 159145,
-      "currency": "USD",
-      "type": "Allocated",
-      "legAmountCents": 39786,
-      "legsInBooking": 4,
-      "approximate": false
-    }
+    "minutes": 340
   },
   {
     "id": 38,
@@ -713,16 +380,7 @@
     "origin": "AMD",
     "destination": "SIN",
     "miles": 2582,
-    "minutes": 330,
-    "price": {
-      "firstFlightId": 36,
-      "amountCents": 159145,
-      "currency": "USD",
-      "type": "Allocated",
-      "legAmountCents": 39786,
-      "legsInBooking": 4,
-      "approximate": false
-    }
+    "minutes": 330
   },
   {
     "id": 39,
@@ -732,16 +390,7 @@
     "origin": "SIN",
     "destination": "SEA",
     "miles": 8065,
-    "minutes": 850,
-    "price": {
-      "firstFlightId": 36,
-      "amountCents": 159145,
-      "currency": "USD",
-      "type": "Allocated",
-      "legAmountCents": 39786,
-      "legsInBooking": 4,
-      "approximate": false
-    }
+    "minutes": 850
   },
   {
     "id": 40,
@@ -751,16 +400,7 @@
     "origin": "SEA",
     "destination": "IAD",
     "miles": 2300,
-    "minutes": 300,
-    "price": {
-      "firstFlightId": 40,
-      "amountCents": 52297,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 26149,
-      "legsInBooking": 2,
-      "approximate": false
-    }
+    "minutes": 300
   },
   {
     "id": 41,
@@ -770,16 +410,7 @@
     "origin": "IAD",
     "destination": "SEA",
     "miles": 2300,
-    "minutes": 362,
-    "price": {
-      "firstFlightId": 40,
-      "amountCents": 52297,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 26148,
-      "legsInBooking": 2,
-      "approximate": false
-    }
+    "minutes": 362
   },
   {
     "id": 42,
@@ -789,16 +420,7 @@
     "origin": "SEA",
     "destination": "LAX",
     "miles": 955,
-    "minutes": 170,
-    "price": {
-      "firstFlightId": 42,
-      "amountCents": 95810,
-      "currency": "USD",
-      "type": "Allocated",
-      "legAmountCents": 31937,
-      "legsInBooking": 3,
-      "approximate": false
-    }
+    "minutes": 170
   },
   {
     "id": 43,
@@ -808,16 +430,7 @@
     "origin": "LAX",
     "destination": "PPT",
     "miles": 4109,
-    "minutes": 495,
-    "price": {
-      "firstFlightId": 42,
-      "amountCents": 95810,
-      "currency": "USD",
-      "type": "Allocated",
-      "legAmountCents": 31937,
-      "legsInBooking": 3,
-      "approximate": false
-    }
+    "minutes": 495
   },
   {
     "id": 44,
@@ -827,16 +440,7 @@
     "origin": "PPT",
     "destination": "SEA",
     "miles": 4800,
-    "minutes": 555,
-    "price": {
-      "firstFlightId": 42,
-      "amountCents": 95810,
-      "currency": "USD",
-      "type": "Allocated",
-      "legAmountCents": 31936,
-      "legsInBooking": 3,
-      "approximate": false
-    }
+    "minutes": 555
   },
   {
     "id": 45,
@@ -846,16 +450,7 @@
     "origin": "SEA",
     "destination": "BOS",
     "miles": 2489,
-    "minutes": 325,
-    "price": {
-      "firstFlightId": 45,
-      "amountCents": 29196,
-      "currency": "USD",
-      "type": "Allocated",
-      "legAmountCents": 14598,
-      "legsInBooking": 2,
-      "approximate": false
-    }
+    "minutes": 325
   },
   {
     "id": 46,
@@ -865,16 +460,7 @@
     "origin": "JFK",
     "destination": "SEA",
     "miles": 2415,
-    "minutes": 399,
-    "price": {
-      "firstFlightId": 45,
-      "amountCents": 29196,
-      "currency": "USD",
-      "type": "Allocated",
-      "legAmountCents": 14598,
-      "legsInBooking": 2,
-      "approximate": false
-    }
+    "minutes": 399
   },
   {
     "id": 47,
@@ -884,16 +470,7 @@
     "origin": "SEA",
     "destination": "MSY",
     "miles": 2084,
-    "minutes": 278,
-    "price": {
-      "firstFlightId": 47,
-      "amountCents": 28228,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 14114,
-      "legsInBooking": 2,
-      "approximate": false
-    }
+    "minutes": 278
   },
   {
     "id": 48,
@@ -903,16 +480,7 @@
     "origin": "MSY",
     "destination": "SEA",
     "miles": 2084,
-    "minutes": 308,
-    "price": {
-      "firstFlightId": 47,
-      "amountCents": 28228,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 14114,
-      "legsInBooking": 2,
-      "approximate": false
-    }
+    "minutes": 308
   },
   {
     "id": 49,
@@ -922,16 +490,7 @@
     "origin": "SEA",
     "destination": "HND",
     "miles": 4792,
-    "minutes": 635,
-    "price": {
-      "firstFlightId": 49,
-      "amountCents": 74231,
-      "currency": "USD",
-      "type": "Allocated",
-      "legAmountCents": 37116,
-      "legsInBooking": 2,
-      "approximate": false
-    }
+    "minutes": 635
   },
   {
     "id": 50,
@@ -941,16 +500,7 @@
     "origin": "HND",
     "destination": "SEA",
     "miles": 4792,
-    "minutes": 545,
-    "price": {
-      "firstFlightId": 49,
-      "amountCents": 74231,
-      "currency": "USD",
-      "type": "Allocated",
-      "legAmountCents": 37115,
-      "legsInBooking": 2,
-      "approximate": false
-    }
+    "minutes": 545
   },
   {
     "id": 51,
@@ -960,16 +510,7 @@
     "origin": "SEA",
     "destination": "OGG",
     "miles": 2640,
-    "minutes": 381,
-    "price": {
-      "firstFlightId": 51,
-      "amountCents": 26110,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 26110,
-      "legsInBooking": 1,
-      "approximate": false
-    }
+    "minutes": 381
   },
   {
     "id": 52,
@@ -979,16 +520,7 @@
     "origin": "OGG",
     "destination": "KOA",
     "miles": 84,
-    "minutes": 35,
-    "price": {
-      "firstFlightId": 52,
-      "amountCents": 3890,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 3890,
-      "legsInBooking": 1,
-      "approximate": false
-    }
+    "minutes": 35
   },
   {
     "id": 53,
@@ -999,15 +531,6 @@
     "destination": "HNL",
     "miles": 164,
     "minutes": null,
-    "price": {
-      "firstFlightId": 53,
-      "amountCents": 25000,
-      "currency": "USD",
-      "type": "Confirmed (user-provided, approx)",
-      "legAmountCents": 12500,
-      "legsInBooking": 2,
-      "approximate": true
-    },
     "note": "Placeholder \u00b7 Mar 7\u20138, 2026; exact date, airline and flight number unconfirmed"
   },
   {
@@ -1019,15 +542,6 @@
     "destination": "SEA",
     "miles": 2677,
     "minutes": null,
-    "price": {
-      "firstFlightId": 53,
-      "amountCents": 25000,
-      "currency": "USD",
-      "type": "Confirmed (user-provided, approx)",
-      "legAmountCents": 12500,
-      "legsInBooking": 2,
-      "approximate": true
-    },
     "note": "Placeholder \u00b7 Mar 7\u20138, 2026; exact date, airline and flight number unconfirmed"
   },
   {
@@ -1038,16 +552,7 @@
     "origin": "SEA",
     "destination": "LAX",
     "miles": 955,
-    "minutes": 186,
-    "price": {
-      "firstFlightId": 55,
-      "amountCents": 14840,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 14840,
-      "legsInBooking": 1,
-      "approximate": false
-    }
+    "minutes": 186
   },
   {
     "id": 56,
@@ -1057,16 +562,7 @@
     "origin": "LAX",
     "destination": "SFO",
     "miles": 338,
-    "minutes": 89,
-    "price": {
-      "firstFlightId": 56,
-      "amountCents": 12840,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 12840,
-      "legsInBooking": 1,
-      "approximate": false
-    }
+    "minutes": 89
   },
   {
     "id": 57,
@@ -1076,16 +572,7 @@
     "origin": "SFO",
     "destination": "SEA",
     "miles": 679,
-    "minutes": 137,
-    "price": {
-      "firstFlightId": 57,
-      "amountCents": 16840,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 16840,
-      "legsInBooking": 1,
-      "approximate": false
-    }
+    "minutes": 137
   },
   {
     "id": 58,
@@ -1095,16 +582,7 @@
     "origin": "SEA",
     "destination": "MUC",
     "miles": 5268,
-    "minutes": 590,
-    "price": {
-      "firstFlightId": 58,
-      "amountCents": 66705,
-      "currency": "USD",
-      "type": "Allocated",
-      "legAmountCents": 33353,
-      "legsInBooking": 2,
-      "approximate": false
-    }
+    "minutes": 590
   },
   {
     "id": 59,
@@ -1114,16 +592,7 @@
     "origin": "MUC",
     "destination": "SPU",
     "miles": 397,
-    "minutes": 80,
-    "price": {
-      "firstFlightId": 58,
-      "amountCents": 66705,
-      "currency": "USD",
-      "type": "Allocated",
-      "legAmountCents": 33352,
-      "legsInBooking": 2,
-      "approximate": false
-    }
+    "minutes": 80
   },
   {
     "id": 60,
@@ -1133,16 +602,7 @@
     "origin": "DBV",
     "destination": "BEG",
     "miles": 186,
-    "minutes": 60,
-    "price": {
-      "firstFlightId": 60,
-      "amountCents": 15550,
-      "currency": "USD",
-      "type": "Allocated",
-      "legAmountCents": 7775,
-      "legsInBooking": 2,
-      "approximate": false
-    }
+    "minutes": 60
   },
   {
     "id": 61,
@@ -1152,16 +612,7 @@
     "origin": "BEG",
     "destination": "ATH",
     "miles": 511,
-    "minutes": 95,
-    "price": {
-      "firstFlightId": 60,
-      "amountCents": 15550,
-      "currency": "USD",
-      "type": "Allocated",
-      "legAmountCents": 7775,
-      "legsInBooking": 2,
-      "approximate": false
-    }
+    "minutes": 95
   },
   {
     "id": 62,
@@ -1171,16 +622,7 @@
     "origin": "ATH",
     "destination": "JTR",
     "miles": 136,
-    "minutes": 50,
-    "price": {
-      "firstFlightId": 62,
-      "amountCents": 12610,
-      "currency": "USD",
-      "type": "Allocated",
-      "legAmountCents": 12610,
-      "legsInBooking": 1,
-      "approximate": false
-    }
+    "minutes": 50
   },
   {
     "id": 63,
@@ -1190,16 +632,7 @@
     "origin": "JTR",
     "destination": "ATH",
     "miles": 136,
-    "minutes": 45,
-    "price": {
-      "firstFlightId": 63,
-      "amountCents": 15130,
-      "currency": "USD",
-      "type": "Allocated",
-      "legAmountCents": 15130,
-      "legsInBooking": 1,
-      "approximate": false
-    }
+    "minutes": 45
   },
   {
     "id": 64,
@@ -1209,16 +642,7 @@
     "origin": "ATH",
     "destination": "ORD",
     "miles": 5450,
-    "minutes": 710,
-    "price": {
-      "firstFlightId": 64,
-      "amountCents": 65403,
-      "currency": "USD",
-      "type": "Allocated",
-      "legAmountCents": 32702,
-      "legsInBooking": 2,
-      "approximate": false
-    }
+    "minutes": 710
   },
   {
     "id": 65,
@@ -1228,16 +652,7 @@
     "origin": "ORD",
     "destination": "SEA",
     "miles": 1716,
-    "minutes": 284,
-    "price": {
-      "firstFlightId": 64,
-      "amountCents": 65403,
-      "currency": "USD",
-      "type": "Allocated",
-      "legAmountCents": 32701,
-      "legsInBooking": 2,
-      "approximate": false
-    }
+    "minutes": 284
   },
   {
     "id": 66,
@@ -1247,16 +662,7 @@
     "origin": "SEA",
     "destination": "SJC",
     "miles": 697,
-    "minutes": 134,
-    "price": {
-      "firstFlightId": 66,
-      "amountCents": 15679,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 7840,
-      "legsInBooking": 2,
-      "approximate": false
-    }
+    "minutes": 134
   },
   {
     "id": 67,
@@ -1266,16 +672,7 @@
     "origin": "SJC",
     "destination": "SEA",
     "miles": 697,
-    "minutes": 137,
-    "price": {
-      "firstFlightId": 66,
-      "amountCents": 15679,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 7839,
-      "legsInBooking": 2,
-      "approximate": false
-    }
+    "minutes": 137
   },
   {
     "id": 68,
@@ -1285,16 +682,7 @@
     "origin": "SEA",
     "destination": "MIA",
     "miles": 2721,
-    "minutes": 343,
-    "price": {
-      "firstFlightId": 68,
-      "amountCents": 78673,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 19669,
-      "legsInBooking": 4,
-      "approximate": false
-    }
+    "minutes": 343
   },
   {
     "id": 69,
@@ -1304,16 +692,7 @@
     "origin": "MIA",
     "destination": "CTG",
     "miles": 1106,
-    "minutes": 173,
-    "price": {
-      "firstFlightId": 68,
-      "amountCents": 78673,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 19668,
-      "legsInBooking": 4,
-      "approximate": false
-    }
+    "minutes": 173
   },
   {
     "id": 70,
@@ -1323,16 +702,7 @@
     "origin": "CTG",
     "destination": "MIA",
     "miles": 1106,
-    "minutes": 183,
-    "price": {
-      "firstFlightId": 68,
-      "amountCents": 78673,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 19668,
-      "legsInBooking": 4,
-      "approximate": false
-    }
+    "minutes": 183
   },
   {
     "id": 71,
@@ -1342,15 +712,6 @@
     "origin": "MIA",
     "destination": "SEA",
     "miles": 2721,
-    "minutes": 404,
-    "price": {
-      "firstFlightId": 68,
-      "amountCents": 78673,
-      "currency": "USD",
-      "type": "Confirmed",
-      "legAmountCents": 19668,
-      "legsInBooking": 4,
-      "approximate": false
-    }
+    "minutes": 404
   }
 ]

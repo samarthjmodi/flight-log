@@ -10,7 +10,7 @@ Run `python3 -m http.server 8000` and open http://localhost:8000. Serve over HTT
 
 `assets/flights.json` holds the 71 completed flights. Statistics update with both year and search filters. Airline names are normalized, distances come from the source log, and durations count only recorded minutes (two are missing). Upcoming and cancelled flights are excluded. The site does not expose booking references or passenger details.
 
-Ticket prices reflect Samarth’s share. Multi-leg booking totals are divided equally into integer cents, with any remainder assigned to the earliest legs; these are estimates rather than airline-provided per-leg fares. USD and INR are kept separate. All 71 flights have prices, including a sponsored $0 fare. User-provided approximate prices are marked as approximate. Hawaii return details remain placeholders; the table preserves that uncertainty. Unknown prices remain null when present. The cost summary follows the active filters.
+Public data excludes ticket prices and financial details. Hawaii return details remain placeholders.
 
 To regenerate from the private, untracked `flight-history.md`, run `python3 scripts/build-data.py`. The original file is deliberately ignored by Git. You may also edit the public JSON directly.
 
@@ -28,4 +28,4 @@ Map geometry and JavaScript libraries are bundled locally; Google Fonts is optio
 
 ## Trip journal
 
-Flights are grouped chronologically into journeys. A departure from Seattle starts a new trip, a return to Seattle ends it, and gaps longer than 60 days start a new group. One-way records stay as their own trips. Grouping uses the complete history before filters; partial groups show matching-leg counts and the full trip cost, explicitly labeled. The headline trip count follows the active filters. Trip date sorting changes group order while keeping legs in travel order.
+Flights are grouped chronologically into journeys. A departure from Seattle starts a new trip, a return to Seattle ends it, and gaps longer than 60 days start a new group. One-way records stay as their own trips. Grouping uses the complete history before filters; partial groups show matching-leg counts. The headline trip count follows the active filters. Trip date sorting changes group order while keeping legs in travel order.

@@ -8,13 +8,6 @@ const number=n=>n.toLocaleString('en-US');
 const dateText=s=>new Date(s+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
 const duration=n=>n==null?'Not recorded':`${Math.floor(n/60)}h ${String(n%60).padStart(2,'0')}m`;
 const city=code=>airports[code][0];
-const money=(cents,currency)=>new Intl.NumberFormat('en-US',{style:'currency',currency,currencyDisplay:currency==='INR'?'code':'symbol'}).format(cents/100);
-function flightPrice(f){
- if(!f.price)return '<span class="price-unknown">Not recorded</span>';
- const p=f.price;
- const label=p.type.startsWith('Sponsored')?'Sponsored · no cost':p.approximate?(p.legsInBooking>1?`Approximate · 1/${p.legsInBooking} of booking`:'Approximate · user provided'):p.legsInBooking>1?`Estimated · 1/${p.legsInBooking} of booking`:p.type==='Allocated'?'Allocated passenger share':'Confirmed';
- return `${p.approximate?'≈ ':''}${money(p.legAmountCents,p.currency)}<small>${label}</small>`;
-}
 function selected(){return flights.filter(f=>(year==='all'||f.date.startsWith(year))&&(!query||[f.airline,f.flight,f.origin,f.destination,city(f.origin),city(f.destination),f.date].join(' ').toLowerCase().includes(query)));}
 function rank(values){const counts=new Map();values.forEach(v=>counts.set(v,(counts.get(v)||0)+1));return [...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));}
 // Group the complete history before applying filters so trips retain their identity.
@@ -56,17 +49,13 @@ function renderJournal(data){
  const rows=[];
  for(const trip of trips){
   const first=trip.legs[0],last=trip.legs.at(-1),partial=trip.visible.length!==trip.legs.length;
-  const amounts=['USD','INR'].map(currency=>{
-   const priced=trip.legs.filter(f=>f.price?.currency===currency);
-   return priced.length?`${priced.some(f=>f.price.approximate)?'≈ ':''}${money(priced.reduce((sum,f)=>sum+f.price.legAmountCents,0),currency)}`:null;
-  }).filter(Boolean);
   const heading=document.createElement('tr');heading.className='trip-heading';heading.style.setProperty('--trip-color',tripColor(trip.id));
   const dates=first.date===last.date?dateText(first.date):`${dateText(first.date)} – ${dateText(last.date)}`;
-  heading.innerHTML=`<th colspan="6" scope="rowgroup"><div class="trip-summary"><div><span class="trip-dates">${dates}</span><strong>${tripRoute(trip.legs)}</strong><span class="trip-count">${partial?`${trip.visible.length} of ${trip.legs.length} flights match filters`:`${trip.legs.length} flight${trip.legs.length===1?'':'s'}`} · ${number(trip.visible.reduce((sum,f)=>sum+f.miles,0))} mi${partial?' shown':''}</span></div><div class="trip-price"><small>Total trip cost</small><b>${amounts.join(' + ')||'Price not recorded'}</b>${partial?'<small>Full trip, including hidden flights</small>':''}</div></div></th>`;
+  heading.innerHTML=`<th colspan="5" scope="rowgroup"><div class="trip-summary"><div><span class="trip-dates">${dates}</span><strong>${tripRoute(trip.legs)}</strong><span class="trip-count">${partial?`${trip.visible.length} of ${trip.legs.length} flights match filters`:`${trip.legs.length} flight${trip.legs.length===1?'':'s'}`} · ${number(trip.visible.reduce((sum,f)=>sum+f.miles,0))} mi${partial?' shown':''}</span></div></div></th>`;
   rows.push(heading);
   for(const f of trip.visible){
    const tr=document.createElement('tr');tr.className='flight-row';
-   tr.innerHTML=`<td>${dateText(f.date)}${f.note?`<small class="flight-note">${f.note}</small>`:''}</td><td class="route-cell" title="${city(f.origin)} to ${city(f.destination)}">${f.origin}<span>→</span>${f.destination}</td><td class="price-cell">${flightPrice(f)}</td><td class="airline-cell">${f.airline}<small>${f.flight==='Unknown'?'Flight number not recorded':f.flight}</small></td><td>${number(f.miles)} mi</td><td>${f.durationApproximate?'≈ ':''}${duration(f.minutes)}</td>`;
+   tr.innerHTML=`<td>${dateText(f.date)}${f.note?`<small class="flight-note">${f.note}</small>`:''}</td><td class="route-cell" title="${city(f.origin)} to ${city(f.destination)}">${f.origin}<span>→</span>${f.destination}</td><td class="airline-cell">${f.airline}<small>${f.flight==='Unknown'?'Flight number not recorded':f.flight}</small></td><td>${number(f.miles)} mi</td><td>${f.durationApproximate?'≈ ':''}${duration(f.minutes)}</td>`;
    rows.push(tr);
   }
  }
@@ -91,14 +80,7 @@ function render(){
  $('airport-note').textContent=visits.length?`${visits[0][1]} arrivals and departures`:'No matching flights';
  $('home-code').textContent=visits[0]?.[0]||'—';
  $('flight-count').textContent=`(${data.length})`;
- const totals=['USD','INR'].map(currency=>{
- const priced=data.filter(f=>f.price?.currency===currency);
- return priced.length?money(priced.reduce((sum,f)=>sum+f.price.legAmountCents,0),currency):null;
- }).filter(Boolean);
- const approximate=data.some(f=>f.price?.approximate);
- $('stats').insertAdjacentHTML('beforeend',`<div class="stat stat-cost"><span class="stat-label">TOTAL TICKET COST</span><strong class="stat-value">${approximate?'≈ ':''}${totals.join(' <small>+</small> ')||(data.length?'Not recorded':'—')}</strong><span class="stat-note">${approximate?'Includes approximate fares · ':''}Samarth’s share · ${data.filter(f=>f.price).length} of ${data.length} flights priced</span></div>`);
- $('data-note').textContent=`Prices reflect Samarth’s share, with multi-leg booking totals split equally across legs (estimated). Any extra cent is assigned to the earliest legs. USD and INR are kept separate. Approximate source prices are marked ≈; sponsored flights cost $0. Ticket prices exclude extras. Completed flights only. Distances are great-circle estimates. Duration totals include available times${missing?`; ${missing} flight duration${missing===1?' is':'s are'} unknown`:''}.`;
- $('price-summary').textContent=`Ticket cost for selected flights: ${approximate?'≈ ':''}${totals.join(' + ')||'Not recorded'} · ${data.filter(f=>f.price).length} of ${data.length} flights priced`;
+ $('data-note').textContent=`Completed flights only. Distances are great-circle estimates. Duration totals include available times${missing?`; ${missing} flight duration${missing===1?' is':'s are'} unknown`:''}.`;
  $('empty').hidden=data.length>0;
  renderJournal(data);
  $('map-detail').textContent=data.length?'Select a route or airport to explore':'No matching flights';
@@ -150,7 +132,7 @@ function renderMap(data,codes){
 }
 async function init(){
  try {
- [flights,world]=await Promise.all([fetch('assets/flights.json?v=history-71').then(r=>{if(!r.ok)throw Error('Flight data unavailable');return r.json();}),fetch('assets/world.json').then(r=>{if(!r.ok)throw Error('Map data unavailable');return r.json();})]);
+ [flights,world]=await Promise.all([fetch('assets/flights.json?v=showcase-1').then(r=>{if(!r.ok)throw Error('Flight data unavailable');return r.json();}),fetch('assets/world.json').then(r=>{if(!r.ok)throw Error('Map data unavailable');return r.json();})]);
  const years=[...new Set(flights.map(f=>f.date.slice(0,4)))].sort();
  for(const y of ['all',...years]){const b=document.createElement('button');b.textContent=y==='all'?'All time':y;b.dataset.year=y;b.onclick=()=>{year=y;render();};$('years').append(b);}
  const svg=d3.select('#map');
